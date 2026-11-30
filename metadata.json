@@ -1,0 +1,6 @@
+{
+  "name": "Build2Defend",
+  "description": "Voice-first AI project builder and hackathon jury simulator for students.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
